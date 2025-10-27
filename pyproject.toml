@@ -1,0 +1,42 @@
+[tool.poetry]
+name = "langraph-project-python"
+version = "0.1.0"
+description = "A project using langgraph and langfuse"
+authors = ["Leonardo Fernandes <leonardo.fernandes@adevinta.com>"]
+readme = "README.md"
+packages = [{include = "langraph_project_python", from = "src"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+langgraph = "^1.0.1"
+langfuse = "^3.8.1"
+langchain = "^1.0.2"
+langchain-openai = "^1.0.1"
+python-dotenv = "^1.2.1"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.2"
+pyright = "^1.1.407"
+ruff = "^0.14.2"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 88
+select = ["E", "F", "W", "I", "UP"]
+ignore = ["E501"]
+
+[tool.pyright]
+include = ["src"]
+exclude = ["**/node_modules",
+    "**/__pycache__",
+    "src/experimental",
+    "src/typestubs"
+]
+reportMissingImports = true
+reportMissingTypeStubs = false
+
+pythonVersion = "3.11"
+pythonPlatform = "Linux"

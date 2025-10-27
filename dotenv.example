@@ -1,0 +1,7 @@
+# Langfuse configuration
+LANGFUSE_PUBLIC_KEY=""
+LANGFUSE_SECRET_KEY=""
+LANGFUSE_HOST="https://cloud.langfuse.com"
+
+# OpenAI configuration
+OPENAI_API_KEY=""
